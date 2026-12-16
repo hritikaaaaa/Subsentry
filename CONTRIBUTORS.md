@@ -127,6 +127,7 @@ Copy-paste this row at the **end of the table** and fill your details:
 | <img src="https://github.com/aman13-oss.png?size=80" width="48" alt="aman13-oss avatar"> | **Aman Kumar** | I am a second-year CSE student at PW Institute of Innovation with a strong interest in AI/ML and Web Development. I am currently learning DSA, Machine Learning, and Deep Learning while continuously improving my technical skills. My goal is to build practical projects, explore new technologies, and actively contribute to open-source projects. | [@aman13-oss](https://github.com/aman13-oss) |
 | <img src="https://github.com/UtkarshCodecom.png?size=80" width="48" alt="UtkarshCodecom avatar"> | **Utkarsh Kumar** | Coding since class 7, always learning a few years ahead, hackathon winner, now exploring ML, robotics and IoT. | [@UtkarshCodecom](https://github.com/UtkarshCodecom) |
 | <img src="https://github.com/icyfire8.png?size=80" width="48" alt="icyfire8 avatar"> | **Ankit Pal** | Tech Enthusiast Sophomore @IIIT Allahabad, interested in Web Dev, DSA and Open-source. | [@icyfire8](https://github.com/icyfire8) |
+| <img src="https://github.com/hritikaaaaa.png?size=80" width="48" alt="hritikaaaaa avatar"> | **Hritika Singh** | first year IT btech student and a tech enthusiast eager to learn something new everyday | [@hritikaaaaa](https://github.com/hritikaaaaa) |
 ---
 
 ## 🧩 Notes
